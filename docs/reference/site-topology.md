@@ -27,6 +27,8 @@ changes a repo's Pages config, `base` path, or deploy mechanism.
 | `research-harness-template` | `https://modeled-information-format.github.io/research-harness-template/` | `/research-harness-template` (from `harness.config.json → site.base`) | **No Pages of its own** (404 if queried directly) — build-then-notify: `docs.yml`'s `notify-deploy` job fires `repository_dispatch: source-updated` to `modeled-information-format.github.io` on push to `main`, which then rebuilds and redeploys | `pages` (dispatch token scoped to `.github.io`) | 7.0.3 / 0.41.1 |
 | `mif-docs-plugin` | `https://modeled-information-format.github.io/mif-docs-plugin/` | `/mif-docs-plugin` | Direct self Pages deploy; site lives in `site/` (isolated `package.json`, separate from the plugin's own tooling deps) | none | 6.4.8 / 0.40.0 |
 | `mif-rs` | `https://modeled-information-format.github.io/mif-rs/` (+ `/mif-rs/rustdoc`) | `/mif-rs` | Direct self Pages deploy: builds `cargo doc`, builds the Astro site, copies rustdoc into the site's `dist/rustdoc`, deploys | none | 7.0.6 / 0.41.3 |
+| `mif-release` | `https://modeled-information-format.github.io/mif-release/` (+ `/mif-release/rustdoc`) | `/mif-release` | Direct self Pages deploy: builds `cargo doc`, builds the Astro site in `site/`, copies rustdoc into the site's `dist/rustdoc`, checks internal links, deploys. `site.yml` builds and link-checks on pull requests | none | 7.4.13 / 0.41.3 |
+| `mif-retrieval` | `https://modeled-information-format.github.io/mif-retrieval/` | `/mif-retrieval` | Direct self Pages deploy: builds the Astro site in `site/` from the repo's `docs/` tree, checks internal links and anchors, deploys. The same workflow builds and link-checks on pull requests without deploying | none | 7.4.13 / 0.41.3 |
 | `gdlc` | *(none)* | — | No Pages deployment of any kind — a Claude Code plugin marketplace, not a docs site | — | — |
 | `mnemonic`, `mnemonic-vscode`, `mif-repo-template`, `design-system` | *(none)* | — | No Pages/Astro config in any of these yet | — | — |
 
@@ -40,7 +42,8 @@ assembly repo serves.
 this risk today — it's composed at `/research-harness-template` by
 `.github.io`'s `deploy.yml`, and has no Pages of its own (confirmed 404). If
 Pages were ever toggled on directly for that repo, the way it already is for
-`ontologies`/`claude-code-plugins`/`mif-docs-plugin`/`mif-rs`, its own
+`ontologies`/`claude-code-plugins`/`mif-docs-plugin`/`mif-rs`/`mif-release`/
+`mif-retrieval`, its own
 project-Pages site would claim the identical URL its composed content already
 occupies. **Before enabling Pages on any repo, check this table for whether
 something else already serves that path.**
