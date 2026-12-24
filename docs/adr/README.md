@@ -1,5 +1,6 @@
 ---
 title: "Architecture Decision Records"
+slug: adr
 ---
 
 This section mirrors the Architecture Decision Records (ADRs) for the Modeled Information Format (MIF) project, whose source of record is the [`adr/` directory of the MIF repository](https://github.com/modeled-information-format/MIF/tree/main/adr). ADR-001 through ADR-012 are mirrored on this site; ADR-013 onward link to the MIF repository.

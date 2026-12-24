@@ -1,0 +1,20 @@
+name: style-gate
+
+# The org style check (STYLE-GUIDE.md in modeled-information-format/.github),
+# as a thin caller of the org central reusable (consume, never reinvent).
+
+on:
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: style-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  style-gate:
+    permissions:
+      contents: read
+      actions: read
+    uses: modeled-information-format/.github/.github/workflows/reusable-style-gate.yml@4e461d4b51b0c81b3f81e803cc97c26ea3431aff
