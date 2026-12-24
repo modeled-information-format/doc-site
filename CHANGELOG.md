@@ -41,5 +41,7 @@ This repository has no numbered releases: the site is published from `main`.
 - **[Docs]**: the decision records are named `ADR-NNN-kebab-title.md`, and
   their index is `docs/adr/README.md`. Their addresses on the site are
   unchanged.
+- **[Docs]**: links to the `MIF` repository's decision records point at
+  `docs/adr/`, where that repository now keeps them.
 - **[Docs]**: the home page says mif-release is built from a bundle, and
   describes mif-docs as the org landing page does.

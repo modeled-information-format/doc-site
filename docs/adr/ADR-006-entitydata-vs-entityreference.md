@@ -22,7 +22,7 @@ audience:
 related:
   - /docs/adr/adr-004-three-tier-trait-inheritance/
   - /docs/adr/adr-002-dual-format-design/
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-021-container-profile.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-021-container-profile.md
 ---
 
 # ADR-006: EntityData vs EntityReference

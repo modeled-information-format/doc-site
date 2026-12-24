@@ -24,7 +24,7 @@ related:
   - /docs/adr/adr-003-obsidian-compatibility/
   - /docs/adr/adr-007-github-raw-urls-for-schema-ids/
   - /docs/adr/adr-011-markdown-canonical-derived-jsonld/
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-017-revert-obsidian-compatibility.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-017-revert-obsidian-compatibility.md
 ---
 
 # ADR-002: Dual-Format Design (Markdown + JSON-LD)
@@ -276,8 +276,8 @@ derived. Mitigations:
 
 ## Related Decisions
 
-- [ADR-003: Obsidian Compatibility](/docs/adr/adr-003-obsidian-compatibility/) (superseded by [ADR-017](https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-017-revert-obsidian-compatibility.md)) — originally made the Markdown format valid Obsidian notes; ADR-017 reverted the Obsidian-specific conventions (wiki-links, `@[[entity]]` references, block references, embeds) while keeping the parts that were never Obsidian-specific (YAML frontmatter, plain-text/local-first storage, folder-as-namespace).
-- [ADR-017: Revert Obsidian Compatibility](https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-017-revert-obsidian-compatibility.md) — the Markdown format's human-authoring surface today is vendor-neutral CommonMark plus standard markdown-link relationships and frontmatter entity references, not Obsidian compatibility.
+- [ADR-003: Obsidian Compatibility](/docs/adr/adr-003-obsidian-compatibility/) (superseded by [ADR-017](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-017-revert-obsidian-compatibility.md)) — originally made the Markdown format valid Obsidian notes; ADR-017 reverted the Obsidian-specific conventions (wiki-links, `@[[entity]]` references, block references, embeds) while keeping the parts that were never Obsidian-specific (YAML frontmatter, plain-text/local-first storage, folder-as-namespace).
+- [ADR-017: Revert Obsidian Compatibility](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-017-revert-obsidian-compatibility.md) — the Markdown format's human-authoring surface today is vendor-neutral CommonMark plus standard markdown-link relationships and frontmatter entity references, not Obsidian compatibility.
 - [ADR-007: GitHub Raw URLs for Schema IDs](/docs/adr/adr-007-github-raw-urls-for-schema-ids/) — the JSON-LD projection requires resolvable schema `$id` / `@context` URIs, the scheme that ADR establishes.
 - [ADR-011: Markdown-Canonical with Derived JSON-LD](/docs/adr/adr-011-markdown-canonical-derived-jsonld/) — refines this decision: Markdown is the canonical source of truth and JSON-LD is a derived projection, replacing the original co-equality framing.
 

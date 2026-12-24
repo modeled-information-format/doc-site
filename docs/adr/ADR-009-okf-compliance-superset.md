@@ -27,7 +27,7 @@ related:
   - /docs/adr/adr-012-okf-conformance-tested-invariant/
   - /docs/adr/adr-001-cognitive-triad-taxonomy/
   - /docs/adr/adr-008-decay-model-rationale/
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-021-container-profile.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-021-container-profile.md
 ---
 
 # ADR-009: OKF Compliance as a Superset (Pinned OKF v0.1)
