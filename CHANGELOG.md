@@ -29,6 +29,9 @@ This repository has no numbered releases: the site is published from `main`.
 - **[Site]**: the home page mark is drawn with stylesheet classes and
   variables, so it follows the light and dark themes. It held hard-coded
   colors before.
+- **[Site]**: the home page mark's center box is smaller and the lower two
+  quadrants sit lower, so the box no longer covers the dot before
+  "Explanation".
 - **[Site]**: the home page carries "MIF home" and "Specification" as hero
   links, in place of "Read the spec".
 - **[Site]**: the "MIF ecosystem" sidebar group matches the style guide. The
@@ -39,4 +42,4 @@ This repository has no numbered releases: the site is published from `main`.
   their index is `docs/adr/README.md`. Their addresses on the site are
   unchanged.
 - **[Docs]**: the home page says mif-release is built from a bundle, and
-  describes mif-docs as a documentation skill suite.
+  describes mif-docs as the org landing page does.
