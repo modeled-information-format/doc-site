@@ -9,7 +9,7 @@ tags:
   - compatibility
   - wiki-links
 status: superseded
-superseded_by: https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-017-revert-obsidian-compatibility.md
+superseded_by: https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-017-revert-obsidian-compatibility.md
 created: 2026-01-27
 updated: 2026-06-29
 author: MIF Maintainers
@@ -21,7 +21,7 @@ audience:
   - developers
   - architects
 related:
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-017-revert-obsidian-compatibility.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-017-revert-obsidian-compatibility.md
   - /docs/adr/adr-002-dual-format-design/
   - /docs/adr/adr-005-underscore-namespace-prefix/
 ---
@@ -30,7 +30,7 @@ related:
 
 ## Status
 
-Superseded by [ADR-017](https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-017-revert-obsidian-compatibility.md).
+Superseded by [ADR-017](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-017-revert-obsidian-compatibility.md).
 
 The Obsidian-specific conventions decided here — wiki-link relationships,
 `@[[Name|Type]]` entity references, block references, and embeds — were never

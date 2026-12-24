@@ -25,7 +25,7 @@ related:
   - /docs/adr/adr-009-okf-compliance-superset/
   - /docs/adr/adr-007-github-raw-urls-for-schema-ids/
   - /docs/adr/adr-012-okf-conformance-tested-invariant/
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-021-container-profile.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-021-container-profile.md
 ---
 
 # ADR-011: Markdown-Canonical with Derived JSON-LD Projection

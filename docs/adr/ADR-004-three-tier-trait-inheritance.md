@@ -22,8 +22,8 @@ audience:
 related:
   - /docs/adr/adr-006-entitydata-vs-entityreference/
   - /docs/adr/adr-001-cognitive-triad-taxonomy/
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-019-deploy-time-attested-ontology-vendoring.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-019-deploy-time-attested-ontology-vendoring.md
 ---
 
 # ADR-004: Three-Tier Trait Inheritance
@@ -268,8 +268,8 @@ driver of reasoning simplicity intact. Mitigations:
 
 - [ADR-006: EntityData vs EntityReference](/docs/adr/adr-006-entitydata-vs-entityreference/) — EntityData relies on the trait system to give structured entities their field schemas.
 - [ADR-001: Cognitive Triad Taxonomy](/docs/adr/adr-001-cognitive-triad-taxonomy/) — the base knowledge types that traits extend and enrich.
-- [ADR-018: Ontology Corpus: Dedicated Repository, Flat Layout, and Versioned Serving](https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md) — relocated `mif-base`/`shared-traits` and every domain ontology this ADR's traits live in to the dedicated `ontologies` repo as sole source of record.
-- [ADR-019: Deploy-Time, Attestation-Verified Ontology Vendoring](https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-019-deploy-time-attested-ontology-vendoring.md) — the mechanism by which this repo consumes the relocated ontology content at deploy time.
+- [ADR-018: Ontology Corpus: Dedicated Repository, Flat Layout, and Versioned Serving](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md) — relocated `mif-base`/`shared-traits` and every domain ontology this ADR's traits live in to the dedicated `ontologies` repo as sole source of record.
+- [ADR-019: Deploy-Time, Attestation-Verified Ontology Vendoring](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-019-deploy-time-attested-ontology-vendoring.md) — the mechanism by which this repo consumes the relocated ontology content at deploy time.
 
 ## Links
 

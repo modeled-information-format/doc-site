@@ -20,7 +20,7 @@ audience:
 related:
   - /docs/adr/adr-001-cognitive-triad-taxonomy/
   - /docs/adr/adr-003-obsidian-compatibility/
-  - https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md
 ---
 
 # ADR-005: Underscore Namespace Prefix Convention
@@ -233,7 +233,7 @@ burden:
 
 - [ADR-001: Cognitive Triad Taxonomy](/docs/adr/adr-001-cognitive-triad-taxonomy/) — the prefix convention exists because the three base types it names are the cognitive-triad categories.
 - [ADR-003: Obsidian Compatibility](/docs/adr/adr-003-obsidian-compatibility/) — the underscore prefix stays visible and well-behaved inside Obsidian vaults, where a dot prefix would not.
-- [ADR-018: Ontology Corpus: Dedicated Repository, Flat Layout, and Versioned Serving](https://github.com/modeled-information-format/MIF/blob/main/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md) — the corpus layout this convention applies to now lives in the dedicated `ontologies` repo.
+- [ADR-018: Ontology Corpus: Dedicated Repository, Flat Layout, and Versioned Serving](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md) — the corpus layout this convention applies to now lives in the dedicated `ontologies` repo.
 
 ## Links
 
