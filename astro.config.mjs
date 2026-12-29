@@ -88,7 +88,6 @@ export default defineConfig({
             { label: "MIF home", link: "https://modeled-information-format.github.io/" },
             { label: "mif-rs", link: "https://modeled-information-format.github.io/mif-rs/" },
             { label: "mif-release", link: "https://modeled-information-format.github.io/mif-release/" },
-            { label: "mif-retrieval", link: "https://modeled-information-format.github.io/mif-retrieval/" },
             { label: "mif-docs", link: "https://modeled-information-format.github.io/mif-docs-plugin/" },
             { label: "Ontology corpus", link: "https://modeled-information-format.github.io/ontologies/" },
             { label: "Plugin marketplace", link: "https://modeled-information-format.github.io/claude-code-plugins/" },

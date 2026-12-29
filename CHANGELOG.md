@@ -23,6 +23,10 @@ This repository has no numbered releases: the site is published from `main`.
 
 ### Changed
 
+- **[Site]**: retrieval is shown as part of `mif-rs`, where the
+  `mif-retrieval` program is now built and released. The home page card opens
+  `/mif-rs/retrieval/`, and the "MIF ecosystem" sidebar group no longer lists
+  `mif-retrieval`.
 - **[Brand]**: `src/styles/mif-brand.css` is now the org's canonical
   stylesheet, byte for byte. It adds the light-theme accents, the state
   colors, a focus ring and the home page mark classes.
