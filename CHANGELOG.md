@@ -23,6 +23,10 @@ This repository has no numbered releases: the site is published from `main`.
 
 ### Changed
 
+- **[Docs]**: the tutorial, the API reference and the schema reference write
+  a namespace without an underscore before its base type:
+  `semantic/decisions`, not `_semantic/decisions`. Older documents that hold
+  the underscore stay valid, and tools read both forms as the same namespace.
 - **[Site]**: retrieval is shown as part of `mif-rs`, where the
   `mif-retrieval` program is now built and released. The home page card opens
   `/mif-rs/retrieval/`, and the "MIF ecosystem" sidebar group no longer lists

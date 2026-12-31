@@ -44,7 +44,7 @@ id: 550e8400-e29b-41d4-a716-446655440000
 type: semantic
 created: 2026-01-26T10:00:00Z
 modified: 2026-01-26T10:00:00Z
-namespace: _semantic/preferences
+namespace: semantic/preferences
 title: "Dark Mode Preference"
 tags:
   - ui
@@ -73,7 +73,7 @@ created: 2026-01-26T10:00:00Z
 ontology:
   id: regenerative-agriculture
   version: "0.1.0"
-namespace: _semantic/livestock
+namespace: semantic/livestock
 ---
 
 Herd of 85 Angus-cross beef cattle managed with adaptive multi-paddock grazing.
@@ -89,7 +89,10 @@ MIF uses three base knowledge types, a general taxonomy of how knowledge is stru
 | `episodic` | Events and experiences | Incidents, sessions, conversations, timelines |
 | `procedural` | How-to processes | Runbooks, patterns, migration guides, workflows |
 
-Specific categorization is expressed through namespaces (e.g., `_semantic/decisions`, `_episodic/incidents`).
+Specific categorization is expressed through namespaces (e.g., `semantic/decisions`, `episodic/incidents`).
+
+A namespace begins with its base type, without an underscore. Older documents may hold
+`_semantic/decisions`. Tools read both forms as the same namespace.
 
 ## Conformance Levels
 
@@ -123,7 +126,7 @@ id: 7b3c1e90-5a2f-4c8d-9e10-2f6a4b8c1d3e
 type: semantic
 created: 2026-01-26T10:00:00Z
 modified: 2026-01-26T10:00:00Z
-namespace: _semantic/decisions
+namespace: semantic/decisions
 title: "Use PostgreSQL for Data Storage"
 tags:
   - database
@@ -232,7 +235,7 @@ Every `.md` file in the bundle other than the OKF reserved filenames
 bundle documentation in `index.md`, not a frontmatter-less `README.md`.
 Directory placement is independent of the frontmatter `namespace`:
 `semantic/dark-mode-preference.md` can declare
-`namespace: _semantic/preferences`.
+`namespace: semantic/preferences`.
 
 ## Using Custom Ontologies
 
@@ -274,7 +277,7 @@ created: 2026-01-26T10:00:00Z
 ontology:
   id: my-project
   version: "0.1.0"
-namespace: _semantic/features
+namespace: semantic/features
 aliases:
   - feature-dark-mode
 ---
@@ -312,7 +315,7 @@ abbreviated):
   "created": "2026-01-26T10:00:00Z",
   "modified": "2026-01-26T10:00:00Z",
   "timestamp": "2026-01-26T10:00:00Z",
-  "namespace": "_semantic/preferences",
+  "namespace": "semantic/preferences",
   "tags": ["ui", "accessibility", "preference"]
 }
 ```
