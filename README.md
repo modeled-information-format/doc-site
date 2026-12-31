@@ -26,7 +26,7 @@ repository.
 | `docs/how-to/` | Steps to reach one goal |
 | `docs/reference/` | Facts to look up, including the [site topology](docs/reference/site-topology.md) and the published [style guide](docs/reference/style-guide.md) |
 | `docs/explanation/` | Background and reasons |
-| `docs/adr/` | Decision records ADR-001 to ADR-012, mirrored from the `MIF` repository. See the [index](docs/adr/README.md) |
+| `docs/adr/` | Decision records ADR-001 to ADR-012, ADR-030 and ADR-038, mirrored from the `MIF` repository. See the [index](docs/adr/README.md) |
 | `src/`, `public/`, `astro.config.mjs` | The site: theme, logo, favicon and sidebar |
 
 `src/content/docs` is a symlink to `docs/`, so the site is built from the same

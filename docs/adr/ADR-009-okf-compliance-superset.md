@@ -11,7 +11,7 @@ tags:
   - governance
 status: accepted
 created: 2026-06-18
-updated: 2026-07-11
+updated: 2026-12-27
 author: MIF Maintainers
 project: MIF
 technologies:
@@ -28,13 +28,14 @@ related:
   - /docs/adr/adr-001-cognitive-triad-taxonomy/
   - /docs/adr/adr-008-decay-model-rationale/
   - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-021-container-profile.md
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-028-links-between-bundles.md
 ---
 
 # ADR-009: OKF Compliance as a Superset (Pinned OKF v0.1)
 
 ## Status
 
-Accepted
+Accepted (amended 2026-12: the criteria are restated, not copied; see Amendment section)
 
 ## Context
 
@@ -211,6 +212,7 @@ independence (own governance). Mitigations:
 - [ADR-012: OKF Conformance as a Tested Invariant](/docs/adr/adr-012-okf-conformance-tested-invariant/) — makes this decision machine-checkable.
 - [ADR-001: Cognitive Triad Taxonomy](/docs/adr/adr-001-cognitive-triad-taxonomy/) — the base-type taxonomy is MIF's answer to OKF's deliberately-absent concept-type system.
 - [ADR-008: Decay Model Rationale](/docs/adr/adr-008-decay-model-rationale/) — validity/freshness is MIF's answer to OKF's open "stale-vs-live" question.
+- [ADR-028: Links Between Bundles](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-028-links-between-bundles.md): a link out of a bundle that does not resolve is tolerated in the same way.
 
 ## Links
 
@@ -221,6 +223,20 @@ independence (own governance). Mitigations:
 - **Date:** 2026-06-18
 - **Source:** SPECIFICATION.md Abstract ("MIF answers OKF's open questions") and Invariant 5; `docs/okf-conformance.md`.
 - **Related ADRs:** ADR-010, ADR-011, ADR-012, ADR-001, ADR-008
+
+## Amendment
+
+### 2026-12-27: the pinned criteria are in MIF's own words
+
+This record calls `docs/okf-conformance.md` a "pinned copy" of OKF's criteria. It is not a
+copy: MIF restates the criteria in its own words. The decision stands: MIF conforms to
+that text, and a newer OKF needs an explicit MIF revision.
+
+On this day the text was compared once with OKF 0.1 as published
+([`okf/SPEC.md` of 2026-06-12](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/ee67a5ca2704/okf/SPEC.md),
+§9). MIF's criteria cover the first two of its three points. The third is missing: where
+`index.md` and `log.md` are present, they follow a set structure. `docs/okf-conformance.md`
+says so. Whether MIF adopts and checks that point is not decided here.
 
 ## Audit
 

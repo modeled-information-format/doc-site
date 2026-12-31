@@ -11,7 +11,7 @@ tags:
   - quality-gate
 status: accepted
 created: 2026-06-18
-updated: 2026-07-11
+updated: 2026-12-27
 author: MIF Maintainers
 project: MIF
 technologies:
@@ -26,13 +26,14 @@ related:
   - /docs/adr/adr-009-okf-compliance-superset/
   - /docs/adr/adr-011-markdown-canonical-derived-jsonld/
   - /docs/adr/adr-002-dual-format-design/
+  - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-028-links-between-bundles.md
 ---
 
 # ADR-012: OKF Conformance Enforced as a Tested CI Invariant
 
 ## Status
 
-Accepted (amended 2026-07-11 — see Amendment section)
+Accepted (amended 2026-07-11 and 2026-12-27 — see Amendment section)
 
 ## Context
 
@@ -172,6 +173,7 @@ v1.0.0 development branch are not silently un-gated.
 - [ADR-009: OKF Compliance as a Superset](/docs/adr/adr-009-okf-compliance-superset/) — the conformance contract this workflow enforces.
 - [ADR-011: Markdown-Canonical with Derived JSON-LD](/docs/adr/adr-011-markdown-canonical-derived-jsonld/) — the lossless round-trip job verifies its core invariant.
 - [ADR-002: Dual Format Design](/docs/adr/adr-002-dual-format-design/) — format parity is what the round-trip and schema jobs protect.
+- [ADR-028: Links Between Bundles](https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-028-links-between-bundles.md): adds an opt-in check to the same validator.
 
 ## Links
 
@@ -241,6 +243,13 @@ above once that assumption was checked against the `ontologies` repo's
 actual CI and found false. Editorial accuracy to what the job runs, plus an
 honest accounting of the resulting coverage gap — not a design change to
 `validate.yml` itself, which this amendment does not touch.
+
+### 2026-12-27: the gap in the `ontologies` repository is closed
+
+[ontologies#51](https://github.com/modeled-information-format/ontologies/issues/51), which
+this record calls open, was closed as completed on 2026-07-11. The `ci.yml` of that
+repository has a job, `validate-ontologies`, that checks each ontology against
+`ontology.schema.json`.
 
 ## Audit
 
