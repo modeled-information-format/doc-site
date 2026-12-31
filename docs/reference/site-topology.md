@@ -48,15 +48,12 @@ project-Pages site would claim the identical URL its composed content already
 occupies. **Before enabling Pages on any repo, check this table for whether
 something else already serves that path.**
 
-**`doc-site` has no notify-deploy hook.** Unlike `research-harness-template`
-(whose `docs.yml` fires `repository_dispatch: source-updated` on push to
-`main`), a push to `doc-site`'s `main` does not itself trigger
-`modeled-information-format.github.io` to rebuild — `/docs` only picks up
-doc-site's latest content when something else (a manual `workflow_dispatch`,
-or `research-harness-template`'s own dispatch) causes the org site to
-rebuild. If `/docs` looks stale after a doc-site merge, this is why —
-either add the same notify-deploy job `research-harness-template` uses, or
-manually dispatch `modeled-information-format.github.io`'s `deploy.yml`.
+**`doc-site` notifies the org site.** Its `ci.yml` has the same
+`notify-deploy` job as `research-harness-template`'s `docs.yml`: after a green
+build on a push to `main`, it fires `repository_dispatch: source-updated`, and
+`modeled-information-format.github.io` rebuilds, so `/docs` picks up the merge.
+If `/docs` still looks stale, look at that job's run, or manually dispatch
+`modeled-information-format.github.io`'s `deploy.yml`.
 
 **`.github`'s Pages toggle is dead, not dangerous — but don't build on it.**
 Its repo settings report `has_pages: true`, but no workflow in the repo
