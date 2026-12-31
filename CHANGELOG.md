@@ -23,6 +23,11 @@ This repository has no numbered releases: the site is published from `main`.
 
 ### Changed
 
+- **[Docs]**: the decision records under `docs/adr/` are taken over from
+  the `MIF` repository as of its commit `316e5df`. ADR-005 is superseded by
+  the new ADR-038, which says that a namespace is written without an
+  underscore before its base type. ADR-030 is new on this site, and the
+  index lists ADR-001 to ADR-038.
 - **[Docs]**: the tutorial, the API reference and the schema reference write
   a namespace without an underscore before its base type:
   `semantic/decisions`, not `_semantic/decisions`. Older documents that hold

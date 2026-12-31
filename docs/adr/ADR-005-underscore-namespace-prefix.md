@@ -7,9 +7,10 @@ tags:
   - namespace
   - convention
   - filesystem
-status: accepted
+status: superseded
+superseded_by: /docs/adr/adr-038-base-type-namespaces-without-the-underscore/
 created: 2026-01-27
-updated: 2026-07-11
+updated: 2026-12-31
 author: MIF Maintainers
 project: MIF
 technologies:
@@ -21,13 +22,17 @@ related:
   - /docs/adr/adr-001-cognitive-triad-taxonomy/
   - /docs/adr/adr-003-obsidian-compatibility/
   - https://github.com/modeled-information-format/MIF/blob/main/docs/adr/ADR-018-ontology-corpus-dedicated-repository-and-serving.md
+  - /docs/adr/adr-030-definitions-of-one-name-in-an-extends-chain/
+  - /docs/adr/adr-038-base-type-namespaces-without-the-underscore/
 ---
 
 # ADR-005: Underscore Namespace Prefix Convention
 
 ## Status
 
-Accepted
+Superseded by [ADR-038](/docs/adr/adr-038-base-type-namespaces-without-the-underscore/): a namespace names its base type without the underscore, and the form with it is still read.
+
+Before that it was amended twice (2026-12: the prefix applies to the `namespace` value, not to folders; 2026-12-29: the three roots mean the same without it; see Amendment section).
 
 ## Context
 
@@ -244,6 +249,39 @@ burden:
 - **Date:** 2026-01-27
 - **Source:** Ontology examples under `ontologies/examples/` (uniform `_semantic/` / `_episodic/` / `_procedural/` `suggest_namespace` values) and `scripts/validate-namespaces.py`.
 - **Related ADRs:** ADR-001, ADR-003
+
+## Amendment
+
+### 2026-12-27: the prefix is for the `namespace` value, not for folders
+
+- **Folders have no prefix.** This record speaks of directories such as `_semantic/`. In a
+  bundle, the folders are `semantic/`, `episodic/`, and `procedural/`, and where a file
+  lies is independent of its `namespace` (SPECIFICATION.md §3.3). The underscore belongs to
+  the value of the `namespace` field, such as `_semantic/preferences`.
+- **The underscore has a second use.** `_public`, `_shared`, `_local`, and `_system` are
+  visibility prefixes (SPECIFICATION.md §10.2). The underscore marks a reserved name, not
+  only a base type.
+- **Nothing checks the convention.** `scripts/validate-namespaces.py`, named in the
+  Decision Outcome, reads the files and reports no problem in any case. Whether a check
+  should follow, as a warning, is a separate decision.
+
+**Rationale for amendment:** someone who set up a bundle from this record would make other
+folders than the specification and the examples have.
+
+### 2026-12-29: the three roots mean the same without the prefix
+
+[ADR-030](/docs/adr/adr-030-definitions-of-one-name-in-an-extends-chain/) decides that `semantic`,
+`episodic`, and `procedural` as the first segment of a `namespace` mean the same as
+`_semantic`, `_episodic`, and `_procedural`. The form with the underscore stays the one to
+write. Nothing else about the underscore changes: below the root, `land` and `_land` are two
+names.
+
+The question at the end of the amendment above has its answer too: a tool that checks a
+concept against its ontology reports an undeclared namespace as a warning, or as an error in
+strict mode (SPECIFICATION.md §4.3).
+
+**Rationale for amendment:** most published ontologies write the roots without the
+underscore, and concepts write them with it. Decided by the owner on 2026-12-29.
 
 ## Audit
 
